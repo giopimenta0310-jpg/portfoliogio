@@ -2,7 +2,7 @@
  const form=document.querySelector('#contato form')
  const button=form.querySelector('button')
  const status=form.querySelector('[role=status]')
- const label=button.textContent
+ const label=Array.from(button.childNodes)
  form.addEventListener('submit',async event=>{
    event.preventDefault()
    if(button.disabled)return
@@ -18,7 +18,7 @@
      status.textContent='Não foi possível enviar agora. Tente novamente em alguns instantes.'
    }finally{
      button.disabled=false
-     button.textContent=label
+     button.replaceChildren(...label)
    }
  })
 })()

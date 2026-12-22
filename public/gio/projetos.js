@@ -45,7 +45,7 @@ services.forEach((s,i)=>{
  b.innerHTML=`<b aria-hidden="true">0${i+1}</b><svg aria-hidden="true" viewBox="${200*i} 175 200 200">${art[i]}</svg><span><strong>${s.title}</strong><small>${s.summary}</small></span>`
  grid.append(b)
  b.onclick=()=>{
- modal.innerHTML=`<button aria-label="Fechar">×</button><article><header><section><h2 id="servico">${s.title}</h2><p>${s.summary}</p></section><section class="valor"><span>${i===1?"Conforme o formato":"A partir de"}</span><strong>${s.price.replace(/^(a partir de |de )/,"")}</strong> <a href="#contato">Iniciar projeto ↗</a></section></header>
+ modal.innerHTML=`<button aria-label="Fechar">×</button><article><header><section><h2 id="servico">${s.title}</h2><p>${s.summary}</p></section><section class="valor"><span>${i===1?"Conforme o formato":"A partir de"}</span><strong>${s.price.replace(/^(a partir de |de )/,"")}</strong> <a href="#contato">Iniciar projeto<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" style="width:1em;height:1em;vertical-align:-.12em;margin-left:.25em"><path d="M2 14 14 2M3 2h11v11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></section></header>
  ${i===1?'<h3>Encontre o formato ideal</h3><div>'+socialOffers.map(o=>`<aside><b>${o.title}</b><p>${o.text}</p><strong>${o.price}</strong></aside>`).join('')+'</div>':''}
  <h3>Projetos selecionados <small>${s.count} imagens</small></h3><div>${Array.from({length:s.count},(_,j)=>`<img loading="lazy" alt="${s.title} · projeto ${j+1}" src="/portfolio/${s.folder}/${String(j+1).padStart(2,'0')}.jpg">`).join('')}</div></article>`
  modal.querySelector('button').onclick=()=>modal.close()

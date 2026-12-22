@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="pt-BR">
 <meta charset="utf-8">
+<meta name="theme-color" content="#6b1738">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="/gio/final-gio.css"><title>gio. | Estúdio de design independente</title>
 <style>
@@ -150,6 +151,9 @@ h1 svg, .frase svg { display: block; width: 100%; height: 100% }
  .frase p{font-size:clamp(15px,4vw,20px);top:6svh}
 }
 .passagem {position:absolute;inset:0;z-index:3;pointer-events:none;background:#1e1e1d;opacity:var(--passagem,0)}
+html {background:var(--topo,#6b1738)}
+body {background:var(--base,#6b1738)}
+.acoes a {display:flex;justify-content:center;align-items:center}
 </style>
 <main class="abertura" id="inicio">
   <section class="tela" aria-labelledby="studio"><div class="passagem" aria-hidden="true"></div>
@@ -228,7 +232,7 @@ h1 svg, .frase svg { display: block; width: 100%; height: 100% }
 <path d="M104.167 282.438C107.776 266.503 110.971 250.477 113.75 234.377C114.097 232.337 116.229 217.787 116.657 217.084C117.31 218.143 116.89 224.588 116.837 226.27C116.472 237.979 115.412 249.656 113.66 261.239C111.679 274.878 102.636 320.223 104.667 330.616C105.752 336.163 108.863 339.691 113.167 343.103L113.309 343.214C111.489 348.831 106.416 364.146 102.064 367.841C104.321 360.32 106.096 352.479 108.49 345.074C94.8548 337.486 98.8488 321.721 101.255 309.016C103.211 298.69 105.264 288.337 107.411 278.05C106.335 279.062 105.036 281.151 104.167 282.438Z" fill="#0A0A0A"/>
 <path d="M203.668 157.956C204.539 166.311 188.255 190.997 182.403 198.209L178.103 203.448L177.3 203.387C167.714 196.789 148.786 169.839 144.946 158.938C145.707 159.392 147.179 160.145 147.607 160.828C147.101 164.219 157.845 179.498 160.216 182.888C165.066 189.821 171.597 196.317 177.333 202.525C186.969 190.949 194.764 180.664 200.277 166.414C201.047 164.426 202.245 161.552 202.22 159.486L203.668 157.956Z" fill="#796041"/>
 <path d="M177.3 203.387L178.103 203.448C178.972 203.867 179.225 204.085 179.979 204.692C180.816 207.321 180.55 211.495 180.543 214.365L174.41 214.387C174.374 209.378 172.662 205.918 177.3 203.387Z" fill="#FABF79"/>
-<path d="M171.879 409.696C172.19 406.961 172.514 403.094 173.054 400.478C173.17 403.759 173.411 407.666 173.345 410.901L171.879 409.696Z" fill="#E5DBDB"/>
+<path d="M171.879 409.696C172.19 406.961 172.514 403.094 173.054 400.478C173.17 403.759 173.411 407.666 173.345 410.901L171.879 409.696Z" fill="#1E1E1D"/>
 <path d="M238.935 217.769C239.951 218.815 244.956 266.12 245.835 272.4C249.463 298.302 255.846 323.908 258.432 349.902C259.75 363.15 259.096 375.299 245.694 381.194C245.593 385.118 245.546 389.043 245.553 392.968C244.396 389.241 243.932 382.391 239.723 381.307C219.642 376.134 199.027 371.247 179.28 364.928C176.96 364.287 165.061 361.107 164.183 359.927C166.556 359.68 182.337 364.806 185.909 365.676C204.346 370.166 224.456 375.668 243.386 377.148C250.163 373.146 252.663 368.036 252.445 360.069C252.006 343.998 249.178 327.641 246.964 311.708C243.718 288.338 240.622 264.998 239.914 241.379C239.679 233.807 238.656 225.252 238.935 217.769Z" fill="#0A0A0A"/>
 <path d="M76.292 220.202C77.5335 220.422 80.599 223.933 81.3755 225.005C89.2745 235.916 91.4905 248.841 90.134 261.748C89.7055 261.931 89.2815 261.741 88.803 261.617C88.3055 260.473 88.2765 259.723 88.156 258.49C86.852 245.17 82.025 232.143 76.292 220.202Z" fill="#0A0A0A"/>
 <path d="M57.9816 205.381L58.5121 205.64L58.3516 206.731C52.1641 215.848 35.6226 219.852 25.5176 216.087L25.0186 215.253C25.8841 214.648 26.7091 215.333 27.8326 215.583C38.6646 217.992 51.0106 214.145 57.9816 205.381Z" fill="#0A0A0A"/>
@@ -271,7 +275,7 @@ h1 svg, .frase svg { display: block; width: 100%; height: 100% }
   <img class="texto-home" src="/gio/home-texto.svg" alt="Cada vez que alguém encontra sua marca, forma uma impressão sobre ela. A gio. é um estúdio de design independente que cria uma direção visual pra essas impressões fazerem sentido juntas.">
   <div class="copy-mobile">Cada vez que alguém encontra sua marca, forma uma impressão sobre ela. A gio. é um estúdio de design independente que cria uma direção visual pra essas impressões fazerem sentido juntas.</div>
   <div class="acoes">
-    <a href="#contato">Iniciar projeto ↗</a>
+    <a href="#contato">Iniciar projeto<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" style="width:1em;height:1em;vertical-align:-.12em;margin-left:.25em"><path d="M2 14 14 2M3 2h11v11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
     <a href="#portfolio">Ver projetos ↓</a>
   </div>
   <img class="assinatura" src="/gio/home-assinatura.svg" alt="gio.">
@@ -315,7 +319,7 @@ h1 svg, .frase svg { display: block; width: 100%; height: 100% }
 <label>Momento da marca<select name="momento"><option>Tenho uma ideia inicial</option><option>Já tenho marca e quero evoluir</option><option>Já tenho briefing e conteúdo</option><option>Busco um trabalho recorrente</option></select></label>
 <label>Faixa de investimento<select name="investimento"><option>Prefiro conversar</option><option>Até R$ 1.500</option><option>R$ 1.500 a R$ 3.000</option><option>R$ 3.000 a R$ 5.000</option><option>Acima de R$ 5.000</option></select></label>
 <label>Quando gostaria de começar?<select name="prazo"><option>Assim que houver disponibilidade</option><option>Em até 30 dias</option><option>Em 1 a 3 meses</option><option>Ainda estou planejando</option></select></label>
-<label>Conte sobre o projeto<textarea name="projeto" required rows="4" placeholder="O que você gostaria de transformar na sua marca?"></textarea></label><button type="submit">Quero conversar sobre meu projeto ↗</button><p role="status"></p></form></section>
+<label>Conte sobre o projeto<textarea name="projeto" required rows="4" placeholder="O que você gostaria de transformar na sua marca?"></textarea></label><button type="submit">Quero conversar sobre meu projeto<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" style="width:1em;height:1em;vertical-align:-.12em;margin-left:.25em"><path d="M2 14 14 2M3 2h11v11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><p role="status"></p></form></section>
   <footer class="rdFooter"><a class="rdLogo rdBrandLogo rdBrandLogoFooter" href="#inicio" aria-label="Gio — voltar ao início"><img src="/gio/gio-rodape.svg" alt="Gio"/></a><div><a href="https://www.instagram.com/pmtgii/" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.behance.net/giovannapimenta2" target="_blank" rel="noreferrer">Behance</a><a href="https://www.linkedin.com/in/giovannapimenta2" target="_blank" rel="noreferrer">LinkedIn</a></div></footer>
 </div>
 <script src="/gio/contato.js"></script>
@@ -329,6 +333,36 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const home = document.querySelector('.revelacao');
 let frame = 0;
 const compact = matchMedia('(max-aspect-ratio: 3/2)');
+const theme = document.querySelector('meta[name="theme-color"]')
+const panels = [...document.querySelectorAll('#portfolio button')]
+const surface = document.querySelector('.final-gio')
+const contact = document.querySelector('#contato')
+function updateBars(photoVisible) {
+  const wine = '#6b1738', cream = '#f6f0e8', pink = '#f29ac2'
+  const palette = [pink, cream, wine, cream, wine]
+  const bounds = panels.map(panel => panel.getBoundingClientRect())
+  const faqStart = surface.getBoundingClientRect().top
+  const contactStart = contact.getBoundingClientRect().top
+  function colorAt(y) {
+    if (document.querySelector('#galeria').open) return cream
+    if (y >= contactStart) return wine
+    if (y >= faqStart) return cream
+    if (bounds.length && y >= bounds[0].top) {
+      const row = bounds.findIndex(rect => rect.bottom > y && rect.left <= innerWidth/2 && rect.right > innerWidth/2)
+      return palette[row] || wine
+    }
+    return photoVisible ? '#eadcd7' : wine
+  }
+  const top = colorAt(1)
+  const bottom = colorAt(innerHeight - 1)
+  if (theme.content !== top) theme.content = top
+  document.documentElement.style.setProperty('--topo',top)
+  document.body.style.setProperty('--base',bottom)
+}
+new MutationObserver(schedule).observe(document.querySelector('#galeria'),{attributes:true,attributeFilter:['open']})
+new ResizeObserver(schedule).observe(surface)
+window.visualViewport?.addEventListener('resize',schedule)
+
 function ease(start,end,value) {
   const t = Math.min(1,Math.max(0,(value-start)/(end-start)));
   return t*t*(3-2*t);
@@ -378,6 +412,7 @@ function render() {
   home.style.transformOrigin = `${shirtX}px ${shirtY}px`;
   home.style.transform = reducedMotion.matches ? '' : `translate(${dx}px,${dy}px) scale(${zoom})`;
   home.style.opacity = opacity;
+  updateBars(opacity >= .5);
   home.classList.toggle('visivel', opacity > 0);
   home.classList.toggle('ativa', opacity >= .98 && (reducedMotion.matches || pullback >= 1));
   home.inert = opacity < .98 || (!reducedMotion.matches && pullback < 1);
