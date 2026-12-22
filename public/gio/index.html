@@ -95,7 +95,11 @@ h1 svg, .frase svg { display: block; width: 100%; height: 100% }
   .retrato {display:none}
   .foto-mobile {
     display:block; position:relative; width:100vw; flex:1 0 200px;
-    overflow:hidden; mask-image:linear-gradient(black 75%,transparent 99%);
+    overflow:hidden; background:#eadcd7;
+  }
+  .foto-mobile::after {
+    content:""; position:absolute; inset:72% -1px -1px; pointer-events:none;
+    background:linear-gradient(to bottom,rgba(234,220,215,0),#eadcd7 94%);
   }
   .foto-mobile img {
     position:absolute; left:50%; top:0; transform:translate(-50%,-23%);
