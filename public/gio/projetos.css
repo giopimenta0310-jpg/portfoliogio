@@ -1,0 +1,63 @@
+#portfolio{display:flex;background:#6b1738}
+#portfolio button,#galeria button{border:0;font:inherit;cursor:pointer}
+#portfolio button{flex:1 1 0;min-width:0;display:grid;grid-template-columns:100%;grid-template-rows:1fr 25vw 1fr;place-items:center;overflow:hidden;padding:0;text-align:center;color:#f6f0e8;background:#6b1738;min-height:max(85svh,59vw,calc(25vw + 410px));transition:flex-grow .48s cubic-bezier(.22,.7,.24,1)}
+#portfolio button:first-child{background:#f29ac2;color:#6b1738}
+#portfolio button:nth-child(even){background:#f6f0e8;color:#6b1738}
+#portfolio b{font-size:7vw;letter-spacing:-.08em;line-height:1;font-weight:800;padding-right:.08em}
+#portfolio button:nth-child(even) b{color:#ed619a}
+#portfolio svg{width:26vw;height:26vw;pointer-events:none}
+#portfolio span{width:91%;max-width:18vw;display:block;text-wrap:balance;padding:16px 0}
+#portfolio strong{display:block;font-size:2.34vw;letter-spacing:-.055em;line-height:1}
+#portfolio small{display:block;font-size:clamp(13px,1.08vw,21px);line-height:1.28;margin-top:.8em}
+#portfolio button:focus-visible{outline:4px solid #ffbf63;outline-offset:-5px}
+@media(min-width:901px) and (hover:hover){
+#portfolio button:hover{flex-grow:1.75}
+}
+@media(min-width:901px){
+#portfolio:not(:hover) button:focus-visible{flex-grow:1.75}
+}
+@media(prefers-reduced-motion:reduce){#portfolio button{transition:none}}
+@media(max-width:900px){
+#portfolio{flex-direction:column}
+#portfolio button{
+ flex:1 0 auto;grid-template-columns:55% 45%;grid-template-rows:auto auto;
+ min-height:clamp(220px,56vw,340px);padding:22px 0;position:relative
+}
+#portfolio b,#portfolio span{grid-column:1}
+#portfolio b{grid-row:1;align-self:end;font-size:clamp(40px,11vw,68px)}
+#portfolio span{grid-row:2;align-self:start;width:90%;max-width:340px;padding:10px 0 0}
+#portfolio strong{font-size:clamp(23px,6.4vw,40px)}
+#portfolio small{font-size:clamp(14px,3.45vw,19px);margin-top:9px;line-height:1.28}
+#portfolio svg{position:absolute;top:50%;left:80%;transform:translate(-50%,-50%);width:min(58vw,420px);height:auto;aspect-ratio:1}
+#portfolio button:nth-child(even){grid-template-columns:45% 55%}
+#portfolio button:nth-child(even) :is(b,span){grid-column:2}
+#portfolio button:nth-child(even) svg{left:20%}
+}
+html:has(#galeria[open]){overflow:hidden}
+#galeria{background:#f6f0e8;color:#6b1738;border:0;padding:0;border-radius:24px;width:min(92vw,1150px);max-height:88svh;overscroll-behavior:contain}
+#galeria::backdrop{background:#270716b8}
+#galeria{font:inherit;overflow:auto}
+#galeria button{position:sticky;z-index:1;top:12px;display:block;margin:12px 12px -56px auto;background:#6b1738;color:#fff;border-radius:50%;width:44px;height:44px;font-size:28px}
+#galeria article{padding:clamp(22px,4vw,56px)}
+#galeria header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5%;align-items:center;padding:32px 0 32px;border-bottom:1px solid #6b173837}
+#galeria h2{font-size:clamp(44px,5vw,68px);letter-spacing:-.06em;margin:0;line-height:.98;text-wrap:balance}
+#galeria p{max-width:46ch;font-size:clamp(16px,1.35vw,19px);line-height:1.4;margin:16px 0 0;text-wrap:pretty}
+#galeria .valor{padding-left:32px;border-left:1px solid #6b173837;display:grid;gap:4px;min-width:240px}
+#galeria .valor span,#galeria small{font-size:14px;font-weight:500;letter-spacing:0}
+#galeria strong{font-size:clamp(24px,2vw,32px);letter-spacing:-.045em;line-height:1.15}
+#galeria a{display:block;margin-top:14px;border-radius:40px;color:inherit;background:#f29ac2;padding:14px 20px;text-align:center;text-decoration:none;font-weight:700}
+#galeria h3{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:clamp(21px,2vw,28px);letter-spacing:-.04em;margin:28px 0 16px}
+#galeria div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#galeria aside{padding:20px;background:#f6dbe1;border-radius:14px;display:flex;flex-direction:column}
+#galeria aside b{font-size:20px;letter-spacing:-.035em}
+#galeria aside p{font-size:16px;margin:8px 0 18px}
+#galeria aside strong{margin-top:auto;font-size:21px}
+#galeria img{width:100%;border-radius:10px;align-self:start}
+@media(max-width:850px){
+#galeria header{display:block;padding:5px 0 24px}
+#galeria h2{font-size:clamp(30px,9vw,48px);margin-right:38px;overflow-wrap:anywhere}
+#galeria .valor{padding:0;border:0;margin-top:22px;min-width:0}
+#galeria strong{font-size:clamp(21px,6.1vw,28px)}
+#galeria a{margin-top:10px}
+}
+@media(max-width:660px){#galeria div{grid-template-columns:1fr}}
